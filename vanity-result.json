@@ -1,0 +1,9 @@
+{
+  "address": "0x9999e16967a5345de29ea1ff7c06a1794c6d6ebb",
+  "salt": "0x3745fdfa5dd9fcd173a793851cb251c90ae2e16c053565a9c467436b90873d1c",
+  "factoryAddress": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
+  "pattern": "9999",
+  "patternType": "prefix",
+  "attempts": "25145",
+  "timestamp": "2026-01-17T20:46:07.038Z"
+}

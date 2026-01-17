@@ -1,0 +1,13 @@
+{
+  "name": "deposit-contract-vanity",
+  "version": "1.0.0",
+  "description": "Tools for deploying DepositContract with vanity address",
+  "scripts": {
+    "mine": "node scripts/vanity-miner.js",
+    "mine:prefix": "PATTERN_TYPE=prefix node scripts/vanity-miner.js",
+    "mine:suffix": "PATTERN_TYPE=suffix node scripts/vanity-miner.js"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0"
+  }
+}
