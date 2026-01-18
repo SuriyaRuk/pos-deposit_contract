@@ -208,17 +208,11 @@ forge script script/FixEIP1559.s.sol:FixEIP1559 \
   --etherscan-api-key $ETHERSCAN_API_KEY \
   --legacy
 ```
-## Vanity ADDRESS
-# หา salt ที่ทำให้ address ขึ้นต้นด้วย 0x0000
-forge create2 \
-  --starts-with 0000 \
-  --case-sensitive \
-  --deployer $(cast wallet address --private-key $PRIVATE_KEY) \
-  --init-code $(forge inspect YourContract bytecode)
 
 ## Config salt
+```
 IMPL_SALT=$(openssl rand -hex 32) DEPLOYMENT_OUTFILE=deployments/artifact.json DEPLOY_CONFIG_PATH=/path/config forge 
- 
+``` 
 ## License
 
 CC0-1.0
