@@ -213,6 +213,17 @@ forge script script/FixEIP1559.s.sol:FixEIP1559 \
 ```
 IMPL_SALT=$(openssl rand -hex 32) DEPLOYMENT_OUTFILE=deployments/artifact.json DEPLOY_CONFIG_PATH=/path/config forge 
 ``` 
+
+## verify custom chain and exp
+```
+forge verify-contract \                                                                                                                                                                                                                     Sun 18-01-2026 19:59:16
+    0x73Ec94A75dB09a446b719a1f899f6bfA8F984fc0\
+    src/Create2Factory.sol:Create2Factory \
+    --verifier blockscout \
+    --verifier-url https://exp.jfin.lamaexp.com/api \
+    --chain-id 3501 \
+    --rpc-url https://rpc.jfinchain.com
+```
 ## License
 
 CC0-1.0
